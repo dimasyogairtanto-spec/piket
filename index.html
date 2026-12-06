@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jadwal Piket & Nginep - November 2026</title>
+  <title>Jadwal Piket & Nginep - Desember 2026 </title>
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- FontAwesome Icons -->
@@ -52,10 +52,9 @@
       border-bottom: 2px solid var(--accent-piket);
     }
 
-    /* Highlight khusus untuk Agoy & Dimas */
     .highlight-agoy {
       font-weight: bold;
-      color: #d35400; /* Oranye */
+      color: #d35400;
       background-color: #fef5e7;
       padding: 2px 6px;
       border-radius: 4px;
@@ -63,8 +62,16 @@
 
     .highlight-dimas {
       font-weight: bold;
-      color: #8e44ad; /* Ungu */
+      color: #8e44ad;
       background-color: #f4ecf7;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    .highlight-ikhsan {
+      font-weight: bold;
+      color: #dc2626;
+      background-color: #fef2f2;
       padding: 2px 6px;
       border-radius: 4px;
     }
@@ -88,7 +95,7 @@
         <i class="fa-solid fa-calendar-days text-2xl px-1"></i>
       </div>
       <h1 class="text-3xl md:text-4xl font-bold text-slate-800 tracking-tight">Jadwal Piket & Nginep</h1>
-      <p class="text-slate-600 mt-2 text-base md:text-lg">Periode Akhir Tahun (November - Desember 2026)</p>
+      <p class="text-slate-600 mt-2 text-base md:text-lg">Periode Desember 2026 </p>
     </header>
 
     <!-- Search & Control Bar -->
@@ -99,14 +106,14 @@
           type="text" 
           id="searchInput" 
           onkeyup="filterSchedule()" 
-          placeholder="Cari nama anggota (contoh: Gibran, Agoy, Rafly)..." 
+          placeholder="Cari nama anggota (contoh: Gibran, Agoy, Kausar)..." 
           class="w-full pl-11 pr-10 py-3 rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-slate-700 focus:border-transparent text-sm md:text-base"
         />
-        <button id="clearBtn" onclick="clearSearch()" class="hidden absolute right-3 text-slate-400 hover:text-slate-600 p-1">
+        <button id="clearBtn" onclick="clearSearch()" class="hidden absolute right-3 text-slate-400 hover:text-slate-600 p-1" aria-label="Hapus pencarian">
           <i class="fa-solid fa-circle-xmark text-lg"></i>
         </button>
       </div>
-      <div id="searchInfo" class="text-xs text-slate-5-00 mt-2 text-center hidden">
+      <div id="searchInfo" class="text-xs text-slate-500 mt-2 text-center hidden">
         Menampilkan hasil untuk: <span id="searchTerm" class="font-semibold text-slate-700"></span>
       </div>
     </div>
@@ -114,12 +121,10 @@
     <!-- Container Grid Kartu Minggu -->
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="scheduleGrid">
 
-      <!-- MINGGU KE-1 -->
+      <!-- MINGGU KE-1 (DESEMBER 2026) -->
       <div class="card-minggu overflow-hidden" data-week="1">
         <div class="card-header-bg text-white py-3 px-4 text-center font-bold text-lg flex items-center justify-center gap-2">
-          <i class="fa-solid fa-calendar-week text-sm
-
-opacity-80"></i> Minggu Ke-1
+          <i class="fa-solid fa-calendar-week text-sm opacity-80"></i> Minggu Ke-1 (Desember)
         </div>
 
         <div class="p-4 space-y-4">
@@ -131,16 +136,16 @@ opacity-80"></i> Minggu Ke-1
             <table class="w-full text-sm">
               <tbody class="divide-y divide-slate-100">
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium w-1/2">Jumat (30 Oct)</td>
-                  <td class="py-2 text-slate-900 nama-cell">Ikhsan, Roket</td>
+                  <td class="py-2 text-slate-500 font-medium w-1/2">Jumat (04 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Kausar, Ikhsan</td>
                 </tr>
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium">Sabtu (31 Oct)</td>
-                  <td class="py-2 text-slate-900 nama-cell">Baihaqi, icem</td>
+                  <td class="py-2 text-slate-500 font-medium">Sabtu (05 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Kausar, Rafly</td>
                 </tr>
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium">Minggu (01 Nov)</td>
-                  <td class="py-2 text-slate-900 nama-cell">Ridho, Haydar</td>
+                  <td class="py-2 text-slate-500 font-medium">Minggu (06 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Ridho, Kausar</td>
                 </tr>
               </tbody>
             </table>
@@ -154,20 +159,32 @@ opacity-80"></i> Minggu Ke-1
             <table class="w-full text-sm">
               <tbody class="divide-y divide-slate-100">
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium w-1/2">Selasa (27 Oct)</td>
-                  <td class="py-2 text-slate-900 nama-cell">Gibran</td>
+                  <td class="py-2 text-slate-500 font-medium w-1/2">Selasa (01 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Haydar</td>
                 </tr>
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium">Rabu (28 Oct)</td>
+                  <td class="py-2 text-slate-500 font-medium">Rabu (02 Des)</td>
                   <td class="py-2 text-slate-900 nama-cell"><span class="highlight-agoy">Agoy</span></td>
                 </tr>
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium">Kamis (29 Oct)</td>
+                  <td class="py-2 text-slate-500 font-medium">Kamis (03 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Sultan</td>
+                </tr>
+                <tr>
+                  <td class="py-2 text-slate-500 font-medium">Jumat (04 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell"><span class="highlight-dimas">Dimas</span></td>
+                </tr>
+                <tr>
+                  <td class="py-2 text-slate-500 font-medium">Sabtu (05 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Ikhsan</td>
+                </tr>
+                <tr>
+                  <td class="py-2 text-slate-500 font-medium">Minggu (06 Des)</td>
                   <td class="py-2 text-slate-900 nama-cell">Kausar</td>
                 </tr>
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium">Jumat (30 Oct)</td>
-                  <td class="py-2 text-slate-900 nama-cell"><span class="highlight-dimas">Dimas</span></td>
+                  <td class="py-2 text-slate-500 font-medium">Senin (07 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Ridho</td>
                 </tr>
               </tbody>
             </table>
@@ -175,10 +192,10 @@ opacity-80"></i> Minggu Ke-1
         </div>
       </div>
 
-      <!-- MINGGU KE-2 -->
+      <!-- MINGGU KE-2 (DESEMBER 2026) -->
       <div class="card-minggu overflow-hidden" data-week="2">
         <div class="card-header-bg text-white py-3 px-4 text-center font-bold text-lg flex items-center justify-center gap-2">
-          <i class="fa-solid fa-calendar-week text-sm opacity-80"></i> Minggu Ke-2
+          <i class="fa-solid fa-calendar-week text-sm opacity-80"></i> Minggu Ke-2 (Desember)
         </div>
 
         <div class="p-4 space-y-4">
@@ -190,77 +207,16 @@ opacity-80"></i> Minggu Ke-1
             <table class="w-full text-sm">
               <tbody class="divide-y divide-slate-100">
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium w-1/2">Jumat (06 Nov)</td>
-                  <td class="py-2 text-slate-900 nama-cell">Ikhsan, Rafly</td>
+                  <td class="py-2 text-slate-500 font-medium w-1/2">Jumat (11 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Kausar, Ikhsan</td>
                 </tr>
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium">Sabtu (07 Nov)</td>
-                  <td class="py-2 text-slate-900 nama-cell">Hakim, Kausar</td>
+                  <td class="py-2 text-slate-500 font-medium">Sabtu (12 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Kausar, Baihaqi</td>
                 </tr>
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium">Minggu (08 Nov)</td>
-                  <td class="py-2 text-slate-900 nama-cell">Ridho, Sultan</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <!-- Bersih-bersih -->
-          <div>
-            <div class="section-title title-piket pb-1 font-bold text-xs uppercase tracking-wider mb-2 flex items-center gap-1.5">
-              <i class="fa-solid fa-broom text-sm"></i> Jadwal
-
-Bersih-Bersih
-            </div>
-            <table class="w-full text-sm">
-              <tbody class="divide-y divide-slate-100">
-                <tr>
-                  <td class="py-2 text-slate-500 font-medium w-1/2">Selasa (03 Nov)</td>
-                  <td class="py-2 text-slate-900 nama-cell">Gibran</td>
-                </tr>
-                <tr>
-                  <td class="py-2 text-slate-500 font-medium">Rabu (04 Nov)</td>
-                  <td class="py-2 text-slate-900 nama-cell"><span class="highlight-agoy">Agoy</span></td>
-                </tr>
-                <tr>
-                  <td class="py-2 text-slate-500 font-medium">Kamis (05 Nov)</td>
-                  <td class="py-2 text-slate-900 nama-cell">Icem</td>
-                </tr>
-                <tr>
-                  <td class="py-2 text-slate-500 font-medium">Jumat (06 Nov)</td>
-                  <td class="py-2 text-slate-900 nama-cell"><span class="highlight-dimas">Dimas</span></td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </div>
-
-      <!-- MINGGU KE-3 -->
-      <div class="card-minggu overflow-hidden" data-week="3">
-        <div class="card-header-bg text-white py-3 px-4 text-center font-bold text-lg flex items-center justify-center gap-2">
-          <i class="fa-solid fa-calendar-week text-sm opacity-80"></i> Minggu Ke-3
-        </div>
-
-        <div class="p-4 space-y-4">
-          <!-- Nginep -->
-          <div>
-            <div class="section-title title-nginep pb-1 font-bold text-xs uppercase tracking-wider mb-2 flex items-center gap-1.5">
-              <i class="fa-solid fa-bed text-sm"></i> Jadwal Nginep
-            </div>
-            <table class="w-full text-sm">
-              <tbody class="divide-y divide-slate-100">
-                <tr>
-                  <td class="py-2 text-slate-500 font-medium w-1/2">Jumat (13 Nov)</td>
-                  <td class="py-2 text-slate-900 nama-cell">Ikhsan, Baihaqi</td>
-                </tr>
-                <tr>
-                  <td class="py-2 text-slate-500 font-medium">Sabtu (14 Nov)</td>
-                  <td class="py-2 text-slate-900 nama-cell">Kausar, Haydar</td>
-                </tr>
-                <tr>
-                  <td class="py-2 text-slate-500 font-medium">Minggu (15 Nov)</td>
-                  <td class="py-2 text-slate-900 nama-cell">Ridho, Sultan</td>
+                  <td class="py-2 text-slate-500 font-medium">Minggu (13 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Ridho, Kausar</td>
                 </tr>
               </tbody>
             </table>
@@ -274,20 +230,103 @@ Bersih-Bersih
             <table class="w-full text-sm">
               <tbody class="divide-y divide-slate-100">
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium w-1/2">Selasa (10 Nov)</td>
+                  <td class="py-2 text-slate-500 font-medium w-1/2">Selasa (08 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell"><span class="highlight-ikhsan">Ikhsan</span></td>
+                </tr>
+                <tr>
+                  <td class="py-2 text-slate-500 font-medium">Rabu (09 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell"><span class="highlight-agoy">Agoy</span></td>
+                </tr>
+                <tr>
+                  <td class="py-2 text-slate-500 font-medium">Kamis (10 Des)</td>
                   <td class="py-2 text-slate-900 nama-cell">Roket</td>
                 </tr>
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium">Rabu (11 Nov)</td>
-                  <td class="py-2 text-slate-900 nama-cell"><span class="highlight-agoy">Agoy</span></td>
+                  <td class="py-2 text-slate-500 font-medium">Jumat (11 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell"><span class="highlight-dimas">Dimas</span></td>
                 </tr>
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium">Kamis (12 Nov)</td>
+                  <td class="py-2 text-slate-500 font-medium">Sabtu (12 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Ikhsan</td>
+                </tr>
+                <tr>
+                  <td class="py-2 text-slate-500 font-medium">Minggu (13 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Kausar</td>
+                </tr>
+                <tr>
+                  <td class="py-2 text-slate-500 font-medium">Senin (14 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Ridho</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- MINGGU KE-3 (DESEMBER 2026) -->
+      <div class="card-minggu overflow-hidden" data-week="3">
+        <div class="card-header-bg text-white py-3 px-4 text-center font-bold text-lg flex items-center justify-center gap-2">
+          <i class="fa-solid fa-calendar-week text-sm opacity-80"></i> Minggu Ke-3 (Desember)
+        </div>
+
+        <div class="p-4 space-y-4">
+          <!-- Nginep -->
+          <div>
+            <div class="section-title title-nginep pb-1 font-bold text-xs uppercase tracking-wider mb-2 flex items-center gap-1.5">
+              <i class="fa-solid fa-bed text-sm"></i> Jadwal Nginep
+            </div>
+            <table class="w-full text-sm">
+              <tbody class="divide-y divide-slate-100">
+                <tr>
+                  <td class="py-2 text-slate-500 font-medium w-1/2">Jumat (18 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Kausar, Ikhsan</td>
+                </tr>
+                <tr>
+                  <td class="py-2 text-slate-500 font-medium">Sabtu (19 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Kausar, Icem</td>
+                </tr>
+                <tr>
+                  <td class="py-2 text-slate-500 font-medium">Minggu (20 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Ridho, Kausar</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Bersih-bersih -->
+          <div>
+            <div class="section-title title-piket pb-1 font-bold text-xs uppercase tracking-wider mb-2 flex items-center gap-1.5">
+              <i class="fa-solid fa-broom text-sm"></i> Jadwal Bersih-Bersih
+            </div>
+            <table class="w-full text-sm">
+              <tbody class="divide-y divide-slate-100">
+                <tr>
+                  <td class="py-2 text-slate-500 font-medium w-1/2">Selasa (15 Des)</td>
                   <td class="py-2 text-slate-900 nama-cell">Rafly</td>
                 </tr>
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium">Jumat (13 Nov)</td>
+                  <td class="py-2 text-slate-500 font-medium">Rabu (16 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell"><span class="highlight-agoy">Agoy</span></td>
+                </tr>
+                <tr>
+                  <td class="py-2 text-slate-500 font-medium">Kamis (17 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Gibran</td>
+                </tr>
+                <tr>
+                  <td class="py-2 text-slate-500 font-medium">Jumat (18 Des)</td>
                   <td class="py-2 text-slate-900 nama-cell"><span class="highlight-dimas">Dimas</span></td>
+                </tr>
+                <tr>
+                  <td class="py-2 text-slate-500 font-medium">Sabtu (19 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Ikhsan</td>
+                </tr>
+                <tr>
+                  <td class="py-2 text-slate-500 font-medium">Minggu (20 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Kausar</td>
+                </tr>
+                <tr>
+                  <td class="py-2 text-slate-500 font-medium">Senin (21 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Ridho</td>
                 </tr>
               </tbody>
             </table>
@@ -295,12 +334,10 @@ Bersih-Bersih
         </div>
       </div>
 
-      <!-- MINGGU KE-4 -->
+      <!-- MINGGU KE-4 (DESEMBER 2026) -->
       <div class="card-minggu overflow-hidden" data-week="4">
         <div class="card-header-bg text-white py-3 px-4 text-center font-bold text-lg flex items-center justify-center gap-2">
-          <i class="fa-solid fa-calendar-week text-sm opacity-80"></i>
-
-Minggu Ke-4
+          <i class="fa-solid fa-calendar-week text-sm opacity-80"></i> Minggu Ke-4 (Desember)
         </div>
 
         <div class="p-4 space-y-4">
@@ -312,16 +349,16 @@ Minggu Ke-4
             <table class="w-full text-sm">
               <tbody class="divide-y divide-slate-100">
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium w-1/2">Jumat (20 Nov)</td>
-                  <td class="py-2 text-slate-900 nama-cell">Ikhsan, kausar</td>
+                  <td class="py-2 text-slate-500 font-medium w-1/2">Jumat (25 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Kausar, Ikhsan</td>
                 </tr>
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium">Sabtu (21 Nov)</td>
-                  <td class="py-2 text-slate-900 nama-cell">kausar, gibran</td>
+                  <td class="py-2 text-slate-500 font-medium">Sabtu (26 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Kausar, Haydar</td>
                 </tr>
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium">Minggu (22 Nov)</td>
-                  <td class="py-2 text-slate-900 nama-cell">Ridho, kausar</td>
+                  <td class="py-2 text-slate-500 font-medium">Minggu (27 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Ridho, Kausar</td>
                 </tr>
               </tbody>
             </table>
@@ -335,20 +372,32 @@ Minggu Ke-4
             <table class="w-full text-sm">
               <tbody class="divide-y divide-slate-100">
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium w-1/2">Selasa (17 Nov)</td>
-                  <td class="py-2 text-slate-900 nama-cell">hakim</td>
+                  <td class="py-2 text-slate-500 font-medium w-1/2">Selasa (22 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Sultan</td>
                 </tr>
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium">Rabu (18 Nov)</td>
+                  <td class="py-2 text-slate-500 font-medium">Rabu (23 Des)</td>
                   <td class="py-2 text-slate-900 nama-cell"><span class="highlight-agoy">Agoy</span></td>
                 </tr>
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium">Kamis (19 Nov)</td>
-                  <td class="py-2 text-slate-900 nama-cell">icem</td>
+                  <td class="py-2 text-slate-500 font-medium">Kamis (24 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Baihaqi</td>
                 </tr>
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium">Jumat (20 Nov)</td>
+                  <td class="py-2 text-slate-500 font-medium">Jumat (25 Des)</td>
                   <td class="py-2 text-slate-900 nama-cell"><span class="highlight-dimas">Dimas</span></td>
+                </tr>
+                <tr>
+                  <td class="py-2 text-slate-500 font-medium">Sabtu (26 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Ikhsan</td>
+                </tr>
+                <tr>
+                  <td class="py-2 text-slate-500 font-medium">Minggu (27 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Kausar</td>
+                </tr>
+                <tr>
+                  <td class="py-2 text-slate-500 font-medium">Senin (28 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Ridho</td>
                 </tr>
               </tbody>
             </table>
@@ -356,10 +405,10 @@ Minggu Ke-4
         </div>
       </div>
 
-      <!-- MINGGU KE-5 -->
+      <!-- MINGGU KE-5 (TRANSISI DESEMBER 2026 - JANUARI 2027) -->
       <div class="card-minggu overflow-hidden" data-week="5">
         <div class="card-header-bg text-white py-3 px-4 text-center font-bold text-lg flex items-center justify-center gap-2">
-          <i class="fa-solid fa-calendar-week text-sm opacity-80"></i> Minggu Ke-5
+          <i class="fa-solid fa-calendar-week text-sm opacity-80"></i> Minggu Ke-1 (Januari 2027)
         </div>
 
         <div class="p-4 space-y-4">
@@ -371,76 +420,16 @@ Minggu Ke-4
             <table class="w-full text-sm">
               <tbody class="divide-y divide-slate-100">
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium w-1/2">Jumat (27 Nov)</td>
-                  <td class="py-2 text-slate-900 nama-cell">Ikhsan, kausar</td>
+                  <td class="py-2 text-slate-500 font-medium w-1/2">Jumat (01 Jan)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Kausar, Ikhsan</td>
                 </tr>
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium">Sabtu (28 Nov)</td>
-                  <td class="py-2 text-slate-900 nama-cell">kausar, roket</td>
+                  <td class="py-2 text-slate-500 font-medium">Sabtu (02 Jan)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Kausar, Gibran</td>
                 </tr>
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium">Minggu (29 Nov)</td>
-                  <td class="py-2 text-slate-900 nama-cell">Ridho, kausar</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <!-- Bersih-bersih -->
-          <div>
-            <div class="section-title title-piket pb-1 font-bold text-xs uppercase tracking-wider mb-2 flex items-center gap-1.5">
-              <i class="fa-solid fa-broom text-sm"></i> Jadwal Bersih-Bersih
-
-</div>
-            <table class="w-full text-sm">
-              <tbody class="divide-y divide-slate-100">
-                <tr>
-                  <td class="py-2 text-slate-500 font-medium w-1/2">Selasa (24 Nov)</td>
-                  <td class="py-2 text-slate-900 nama-cell">rafly</td>
-                </tr>
-                <tr>
-                  <td class="py-2 text-slate-500 font-medium">Rabu (25 Nov)</td>
-                  <td class="py-2 text-slate-900 nama-cell"><span class="highlight-agoy">Agoy</span></td>
-                </tr>
-                <tr>
-                  <td class="py-2 text-slate-500 font-medium">Kamis (26 Nov)</td>
-                  <td class="py-2 text-slate-900 nama-cell">baihaqi</td>
-                </tr>
-                <tr>
-                  <td class="py-2 text-slate-500 font-medium">Jumat (27 Nov)</td>
-                  <td class="py-2 text-slate-900 nama-cell"><span class="highlight-dimas">Dimas</span></td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </div>
-
-      <!-- MINGGU KE-6 -->
-      <div class="card-minggu overflow-hidden" data-week="6">
-        <div class="card-header-bg text-white py-3 px-4 text-center font-bold text-lg flex items-center justify-center gap-2">
-          <i class="fa-solid fa-calendar-week text-sm opacity-80"></i> Minggu Ke-6
-        </div>
-
-        <div class="p-4 space-y-4">
-          <!-- Nginep -->
-          <div>
-            <div class="section-title title-nginep pb-1 font-bold text-xs uppercase tracking-wider mb-2 flex items-center gap-1.5">
-              <i class="fa-solid fa-bed text-sm"></i> Jadwal Nginep
-            </div>
-            <table class="w-full text-sm">
-              <tbody class="divide-y divide-slate-100">
-                <tr>
-                  <td class="py-2 text-slate-500 font-medium w-1/2">Jumat (04 Dec)</td>
-                  <td class="py-2 text-slate-900 nama-cell">Ikhsan, Kausar</td>
-                </tr>
-                <tr>
-                  <td class="py-2 text-slate-500 font-medium">Sabtu (05 Dec)</td>
-                  <td class="py-2 text-slate-900 nama-cell">kausar, Rafly</td>
-                </tr>
-                <tr>
-                  <td class="py-2 text-slate-500 font-medium">Minggu (06 Dec)</td>
-                  <td class="py-2 text-slate-900 nama-cell">Ridho, kausar</td>
+                  <td class="py-2 text-slate-500 font-medium">Minggu (03 Jan)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Ridho, Kausar</td>
                 </tr>
               </tbody>
             </table>
@@ -454,20 +443,32 @@ Minggu Ke-4
             <table class="w-full text-sm">
               <tbody class="divide-y divide-slate-100">
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium w-1/2">Selasa (01 Dec)</td>
-                  <td class="py-2 text-slate-900 nama-cell">haydar</td>
+                  <td class="py-2 text-slate-500 font-medium w-1/2">Selasa (29 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Roket</td>
                 </tr>
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium">Rabu (02 Dec)</td>
+                  <td class="py-2 text-slate-500 font-medium">Rabu (30 Des)</td>
                   <td class="py-2 text-slate-900 nama-cell"><span class="highlight-agoy">Agoy</span></td>
                 </tr>
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium">Kamis (03 Dec)</td>
-                  <td class="py-2 text-slate-900 nama-cell">sultan</td>
+                  <td class="py-2 text-slate-500 font-medium">Kamis (31 Des)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Rafly</td>
                 </tr>
                 <tr>
-                  <td class="py-2 text-slate-500 font-medium">Jumat (04 Dec)</td>
+                  <td class="py-2 text-slate-500 font-medium">Jumat (01 Jan)</td>
                   <td class="py-2 text-slate-900 nama-cell"><span class="highlight-dimas">Dimas</span></td>
+                </tr>
+                <tr>
+                  <td class="py-2 text-slate-500 font-medium">Sabtu (02 Jan)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Ikhsan</td>
+                </tr>
+                <tr>
+                  <td class="py-2 text-slate-500 font-medium">Minggu (03 Jan)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Kausar</td>
+                </tr>
+                <tr>
+                  <td class="py-2 text-slate-500 font-medium">Senin (04 Jan)</td>
+                  <td class="py-2 text-slate-900 nama-cell">Ridho</td>
                 </tr>
               </tbody>
             </table>
@@ -480,27 +481,29 @@ Minggu Ke-4
     <!-- Empty Result State -->
     <div id="noResults" class="hidden text-center py-12 bg-white rounded-xl shadow-sm border border-slate-200 mt-4">
       <i class="fa-solid fa-user-slash text-4xl text-slate-300 mb-3"></i>
-      <p class="text-slate-600 font-semibold">Nama anggota tidak ditemukan dalam
-
-jadwal</p>
+      <p class="text-slate-600 font-semibold">Nama anggota tidak ditemukan dalam jadwal</p>
       <p class="text-slate-400 text-sm mt-1">Coba ketikkan nama anggota lain.</p>
     </div>
 
     <footer class="mt-12 text-center text-xs text-slate-400 border-t border-slate-200 pt-6">
-      <p>Aplikasi Jadwal Piket & Nginep © 2026</p>
+      <p>Aplikasi Jadwal Piket & Nginep © 2026 - 2027</p>
     </footer>
   </div>
 
   <script>
-    // Menyimpan HTML asli untuk pemulihan setelah pencarian
+    // Menyimpan konten HTML asli dari setiap sel nama agar bisa dipulihkan saat pencarian diubah/dihapus
     const originalContentMap = new Map();
 
     document.addEventListener('DOMContentLoaded', () => {
-      document.querySelectorAll('.nama-cell').forEach((cell, idx) => {
+      document.querySelectorAll('.nama-cell').forEach((cell) => {
         originalContentMap.set(cell, cell.innerHTML);
       });
     });
 
+    /**
+     * Memfilter kartu minggu berdasarkan input pencarian nama anggota
+     * serta menyoroti (highlight) nama yang cocok.
+     */
     function filterSchedule() {
       const input = document.getElementById('searchInput');
       const filter = input.value.trim().toLowerCase();
@@ -526,19 +529,15 @@ jadwal</p>
         const cells = card.querySelectorAll('.nama-cell');
 
         cells.forEach(cell => {
-          // Kembalikan ke konten awal sebelum pencarian
+          // Kembalikan konten sel ke kondisi awal
           cell.innerHTML = originalContentMap.get(cell);
 
           if (filter.length > 0) {
             const rawText = cell.textContent || cell.innerText;
             if (rawText.toLowerCase().includes(filter)) {
               cardHasMatch = true;
-              
-              // Sorot teks nama yang cocok secara visual
-              const regex = new RegExp(`(${escapeRegExp(filter)})`, 'gi');
-              const textNodes = Array.from(cell.childNodes);
-              
-              // Proses penggantian teks yang ter-highlight
+              // Soroti teks nama yang cocok tanpa merusak tag HTML di dalamnya
+              const regex = new RegExp(`(${escapeRegExp(filter)})(?![^<]*>)`, 'gi');
               cell.innerHTML = cell.innerHTML.replace(regex, '<mark class="search-matched">$1</mark>');
             }
           }
@@ -563,6 +562,9 @@ jadwal</p>
       }
     }
 
+    /**
+     * Menghapus teks pencarian dan menampilkan kembali seluruh jadwal
+     */
     function clearSearch() {
       const input = document.getElementById('searchInput');
       input.value = '';
@@ -570,11 +572,12 @@ jadwal</p>
       input.focus();
     }
 
+    /**
+     * Mengamankan karakter khusus Regex dari input pengguna
+     */
     function escapeRegExp(string) {
       return string.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     }
   </script>
 </body>
 </html>
-
-
